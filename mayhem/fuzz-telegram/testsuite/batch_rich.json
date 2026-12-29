@@ -1,0 +1,72 @@
+{
+ "about": "x",
+ "chats": {
+  "list": [
+   {
+    "name": "Other",
+    "messages": [
+     {
+      "from": "Z",
+      "text": "n",
+      "date_unixtime": "1"
+     }
+    ]
+   },
+   {
+    "type": "x",
+    "messages": []
+   },
+   {
+    "name": "Chatname",
+    "messages": [
+     {
+      "id": 1,
+      "type": "message",
+      "date": "2018-12-05T00:00:00",
+      "date_unixtime": "1544006350",
+      "from": "A",
+      "text": "plain"
+     },
+     {
+      "id": 2,
+      "type": "message",
+      "date_unixtime": "1544006960",
+      "from": "B",
+      "text": [
+       "pre ",
+       {
+        "type": "bold",
+        "text": "bold"
+       },
+       " post",
+       {
+        "type": "link",
+        "text": "https://t.me"
+       }
+      ]
+     },
+     {
+      "id": 3,
+      "type": "service",
+      "date_unixtime": "1544006970",
+      "actor": "A",
+      "action": "join"
+     },
+     {
+      "id": 4,
+      "type": "message",
+      "date_unixtime": "1544006980",
+      "from": "A",
+      "text": ""
+     },
+     {
+      "id": 5,
+      "type": "message",
+      "date_unixtime": "1544006990",
+      "text": "nofrom"
+     }
+    ]
+   }
+  ]
+ }
+}

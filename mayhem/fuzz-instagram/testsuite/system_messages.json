@@ -1,0 +1,46 @@
+{
+  "participants": [
+    {
+      "name": "a"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "a",
+      "timestamp_ms": 1579294140000,
+      "content": "Hello"
+    },
+    {
+      "sender_name": "b",
+      "timestamp_ms": 1579294150000,
+      "content": "Liked a message"
+    },
+    {
+      "sender_name": "b",
+      "timestamp_ms": 1579294160000,
+      "content": "b liked a message"
+    },
+    {
+      "sender_name": "b",
+      "timestamp_ms": 1579294170000,
+      "content": "created a poll: lunch?"
+    },
+    {
+      "sender_name": "a",
+      "timestamp_ms": 1579294180000,
+      "content": "Reacted \u00f0\u009f\u0091\u008d to your message"
+    },
+    {
+      "sender_name": "b",
+      "timestamp_ms": 1579294190000,
+      "share": {
+        "link": "x"
+      }
+    },
+    {
+      "sender_name": "b",
+      "timestamp_ms": 1579294200000,
+      "content": "caf\u00c3\u00a9 \u00e6\u0097\u00a5"
+    }
+  ]
+}

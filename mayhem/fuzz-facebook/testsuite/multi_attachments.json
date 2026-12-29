@@ -1,0 +1,46 @@
+{
+  "participants": [
+    {
+      "name": "A"
+    },
+    {
+      "name": "B"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Zo\u00c3\u00ab",
+      "timestamp_ms": 1579294140000,
+      "content": "caf\u00c3\u00a9 \u00e6\u0097\u00a5",
+      "type": "Generic"
+    },
+    {
+      "sender_name": "B",
+      "timestamp_ms": 1577186580123,
+      "type": "Generic",
+      "photos": [
+        {
+          "uri": "a.jpg",
+          "creation_timestamp": 1
+        }
+      ]
+    },
+    {
+      "sender_name": "B",
+      "timestamp_ms": 0,
+      "content": "epoch",
+      "reactions": [
+        {
+          "reaction": "x",
+          "actor": "A"
+        }
+      ]
+    },
+    {
+      "sender_name": "A",
+      "timestamp_ms": 1600000000000,
+      "content": "plain ascii message",
+      "type": "Generic"
+    }
+  ]
+}

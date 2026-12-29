@@ -1,0 +1,10 @@
+project: savantenvs/chat-miner
+target: fuzz-whatsapp
+testsuite:
+    - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+    - file://mayhem/fuzz-whatsapp/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz-whatsapp
+    libfuzzer: true
+    timeout: 10

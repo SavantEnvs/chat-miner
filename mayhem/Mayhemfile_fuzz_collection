@@ -1,0 +1,10 @@
+project: savantenvs/chat-miner
+target: fuzz-collection
+testsuite:
+    - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+    - file://mayhem/fuzz-collection/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz-collection
+    libfuzzer: true
+    timeout: 10

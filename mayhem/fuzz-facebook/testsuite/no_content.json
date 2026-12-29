@@ -1,0 +1,10 @@
+{
+  "messages": [
+    {
+      "sender_name": "A",
+      "timestamp_ms": 1,
+      "type": "Call",
+      "call_duration": 5
+    }
+  ]
+}

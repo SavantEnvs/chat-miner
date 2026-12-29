@@ -1,0 +1,17 @@
+[
+  {
+    "timestamp": "2020-01-17T21:49:00",
+    "author": "A",
+    "message": "x"
+  },
+  {
+    "timestamp": "2019-12-24T12:23:00.123456",
+    "author": "B",
+    "message": "y"
+  },
+  {
+    "timestamp": "2021-02-03",
+    "author": "C",
+    "message": ""
+  }
+]
